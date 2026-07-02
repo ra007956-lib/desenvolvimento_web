@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Portifólio Pessoal - Leandro Melo</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="paginas/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Leandro Melo</h1>
+      <nav>
+        <a class="navegar" target="frame_principal" href="paginas/inicio.html"><button>Início</button></a>
+        <a class="navegar" target="frame_principal" href="paginas/competencias.html"><button>Competências</button></a>
+        <a class="navegar" target="frame_principal" href="paginas/projetos.html"><button>Projetos</button></a>
+        <a class="navegar" target="frame_principal" href="paginas/certificados.html"><button>Certificados</button></a>
+        <a class="navegar" target="frame_principal" href="paginas/contato.html"><button>Contatos</button></a>
+      </nav>
+    </header>
+    <aside></aside>
+    <div class="conteudo">
+      <main>
+        <iframe name="frame_principal" src="paginas/inicio.html"></iframe>
+
+      </main>
+      <div class="cadastro">
+        <div class="titulo_lead">
+          <h1>VAMOS CONVERSAR?</h1>
+        </div>
+        <div class="intro_lead">
+          <p>
+            Preencha os campos abaixo para entrarmos em contato com você! Essa é
+            a maneira mais fácil para conversarmos sobre negócios e serviços:
+          </p>
+          <img src="media/Leandro_Melo.jpeg" alt="Leandro Melo" />
+        </div>
+        <form name="lead" onsubmit="enviarFormulario()">
+          <p>
+            <label>Nome:<input id="nome_inserir" type="text" required /></label>
+          </p>
+          <p>
+            <label>Telefone:<input type="tel" required /></label>
+          </p>
+          <p><label>Qual o melhor horário para conversar?</label></p>
+          <p>
+            <label><input type="checkbox">Manhã</label>
+          </p>
+          <p>
+            <label><input type="checkbox">Tarde</label>
+          </p>
+          <p>
+            <label><input type="checkbox">Noite</label>
+          </p>
+          <p>
+            <label><input type="submit" value="ENVIAR"></label>
+          </p>
+          <small><p id="confirmar_envio"></p></small>
+        </form>
+      </div>
+    </div>
+    <footer>
+      <p>&copy; 2026 Leandro Melo. Todos os direitos reservados.</p>
+      <p>Desenvolvedor em formação | Comercial | Tecnologia e Inovação</p>
+      <p>
+          E-mail: 007956@libertas.edu.br |
+          Telefone: (35) 9 8894-9131
+        </p>
+    </footer>
+  </body>
+</html>
+
+<!-- <h1>Leandro Melo</h1>
+<p>Meu nome é Leandro Aparecido de Melo Campos, tenho 18 anos de idade e atualmente moro em São Sebastião do Paraíso, Minas
+    Gerais. Atualmente atuo na área comercial e estou buscando novos conhecimentos na área de sistemas. Gosto muito de 
+    tecnologia e tudo que ela nos proporciona e aprender mais sobre tudo isso, me deixa muito intrigado à descobrir novos
+    horizontes.
+</p> -->
